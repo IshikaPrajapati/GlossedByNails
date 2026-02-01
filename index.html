@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <title>GlossedByYouNails</title>
+</head>
+
+<body>
+
+  <nav class="navbar">
+  <div class="nav-container">
+    <img src="logo.jpeg" class="logo" alt="Logo">
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- Nav Links -->
+    <ul class="page" id="navMenu">
+      <li><a href="#services">SERVICES</a></li>
+      <li><a href="#gallery">GALLERY</a></li>
+      <li><a href="#book">BOOK</a></li>
+      <li><a href="#about">ABOUT</a></li>
+      <li><a href="#contact">CONTACT</a></li>
+    </ul>
+  </div>
+</nav>
+
+  <section class="header-sec">
+    <h1>Where every nail is perfectly polished.</h1>
+    <p>TIMELESS. BRAND-READY. PREMIUM.</p>
+    <button>SERVICES</button>
+    <p></p>
+  </section>
+
+  <!-- <section>
+        <h1>GALLARY</h1>
+        
+    </section> -->
+  <h1 style="text-align: center; margin: 20px 20px; font-size: 50px;">GALLARY</h1>
+  <section class="slider-container" id="gallery">
+    <div class="slider-image">
+
+      <div class="slider-img">
+        <img src="g1.jfif" alt="">
+      </div>
+
+      <div class="slider-img">
+        <img src="g2.jfif" alt="">
+      </div>
+
+      <div class="slider-img">
+        <img src="g3.jfif" alt="">
+      </div>
+
+      <div class="slider-img">
+        <img src="g4.jfif" alt="">
+      </div>
+
+      <div class="slider-img">
+        <img src="g5.jfif" alt="">
+      </div>
+
+      <div class="slider-img">
+        <img src="g6.jfif" alt="">
+      </div>
+
+      <div class="slider-img">
+        <img src="g7.jfif" alt="">
+      </div>
+
+    </div>
+  </section>
+  <a href="#GALLARY"><button>View More</button></a>
+
+  <section id="about" class="about-section">
+    <h1 style="text-align: center; margin: 20px 20px; font-size: 50px;">About Glossed By You</h1>
+
+    <div class="container">
+      <img src="Nails.jfif" alt="about" style="width: 350px; margin: 20px 40px; border-radius: 15px;">
+      <div class="about-content">
+        <p>Glossed By You is a nail art studio dedicated to creating clean, glossy, and trend-inspired nail designs.
+          Every set is thoughtfully crafted with attention to detail, using
+          high-quality products to ensure beautiful results and lasting wear. From minimal everyday nails to custom
+          statement designs, Glossed By You
+          focuses on enhancing your personal style while maintaining comfort,
+          hygiene, and elegance.</p>
+        <ul>
+          <li>Premium-quality products</li>
+          <li>Clean & hygienic tools</li>
+          <li>Trend-focused designs</li>
+          <li>Personalized nail sets</li>
+        </ul>
+      </div>
+      <!-- Tagline -->
+      <p class="about-tagline">Where every nail is perfectly polished.</p>
+
+    </div>
+  </section>
+
+  <section id="book" class="book-section">
+
+    <!-- Section Heading -->
+    <div class="book-header">
+      <h2>Book</h2>
+      <p>Let your nails speak elegance.</p>
+    </div>
+
+    <div class="book-container">
+
+      <!-- Booking Info -->
+      <div class="book-info">
+        <h3>Ready for a fresh set?</h3>
+        <p>
+          Whether you’re looking for minimal everyday nails or a glossy statement set, we’re here to create the perfect
+          look for you.
+        </p>
+
+        <ul class="book-features">
+          <li>Custom nail designs</li>
+          <li>Clean & hygienic process</li>
+          <li>Premium products</li>
+          <li>Flexible appointment slots</li>
+        </ul>
+      </div>
+      <!-- Booking Form -->
+      <div class="book-form">
+        <form>
+
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Your name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="Your phone number" required>
+          </div>
+
+          <div class="form-group">
+            <label for="service">Select Service</label>
+            <select id="service" required>
+              <option value="">Choose a service</option>
+              <option>Nail Art</option>
+              <option>Gel Nails</option>
+              <option>Acrylic Nails</option>
+              <option>Custom Nail Set</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="date">Preferred Date</label>
+            <input type="date" id="date" required>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Additional Notes</label>
+            <textarea id="message" rows="4" placeholder="Any specific design or request?"></textarea>
+          </div>
+
+          <button type="submit" class="book-btn">
+            Book Appointment
+          </button>
+
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section">
+
+    <!-- LEFT SIDE -->
+    <div class="contact-left">
+      <h2>Inquire about a design</h2>
+      <p>
+        “Thinking about a custom nail design? Share your idea with us and let’s
+        create something beautiful together.”
+      </p>
+      <img src="g7.jfif" alt="Contact Nails">
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="contact-right">
+
+      <div class="box">
+        <div class="icon">
+          <i class="fa fa-map-marker" aria-hidden="true"></i>
+        </div>
+        <div class="textofcontact">
+          <h3>Address</h3>
+          <p>123 G. Silang St., Kalayaan City 123</p>
+        </div>
+      </div>
+
+      <div class="box">
+        <div class="icon">
+          <i class="fa fa-envelope-o" aria-hidden="true"></i>
+        </div>
+        <div class="textofcontact">
+          <h3>Email</h3>
+          <p>ish.03@gmail.com</p>
+        </div>
+      </div>
+
+      <div class="box">
+        <div class="icon">
+          <i class="fa fa-phone" aria-hidden="true"></i>
+        </div>
+        <div class="textofcontact">
+          <h3>Phone</h3>
+          <p>+632 8123 456</p>
+        </div>
+      </div>
+      <!-- SOCIAL MEDIA -->
+      <div class="social-media">
+        <a href="#" aria-label="Instagram">
+          <i class="fa fa-instagram"></i>
+        </a>
+        <a href="#" aria-label="Facebook">
+          <i class="fa fa-facebook"></i>
+        </a>
+        <a href="#" aria-label="Twitter">
+          <i class="fa fa-twitter"></i>
+        </a>
+      </div>
+
+    </div>
+
+  </section>
+  <footer>Glossed By You Nails © 2026 • India</footer>
+
+</body>
+<script>
+  function toggleMenu() {
+    document.getElementById("navMenu").classList.toggle("show");
+  }
+</script>
+
+</html>
